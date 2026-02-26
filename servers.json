@@ -1,0 +1,16 @@
+{
+  "Servers": {
+    "1": {
+      "Name": "FastAPI Auth DB",
+      "Group": "Servers",
+      "Host": "postgres",
+      "Port": 5432,
+      "MaintenanceDB": "postgres",
+      "Username": "postgres",
+      "Password": "yourpassword",
+      "SSLMode": "prefer",
+      "SavePassword": true,
+      "Comment": "Local PostgreSQL for FastAPI Auth project"
+    }
+  }
+}

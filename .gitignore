@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment files
+.env
+p.env
+env/
+venv/
+
+# Database
+*.db
+*.sqlite3
+
+# Output / results
+llm_extraction_results/
+mnt/user-data/
+
+# OS / editor files
+*.DS_Store
